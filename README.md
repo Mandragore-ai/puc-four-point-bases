@@ -7,11 +7,12 @@
 Cette recherche est publiée pour que d'autres puissent reproduire les prototypes
 et partager leurs mesures. Si vous poursuivez les essais, nous serions heureux
 de recevoir vos données, y compris les échecs, avec le modèle exact, l'appareil,
-le protocole et les résultats bruts ou agrégés. Contactez-nous avant toute
-publication ou exploitation commerciale commune.
+le protocole et les résultats bruts ou agrégés. Contactez-nous pour
+publier ou exploiter ensemble.
 
-**Licence :** [CC BY-NC 4.0](LICENSE.md) pour nos modèles, images, documents et
-données. Attribution requise ; usage commercial sur accord séparé.
+**Licences ouvertes :** modèles 3D sous **CERN-OHL-S-2.0**, textes, images et
+données sous **CC BY-SA 4.0**. Usage commercial permis, avec citation et partage
+à l'identique. Détails : [LICENCES.md](LICENCES.md).
 
 ## Concept et intéret
 
